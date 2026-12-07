@@ -1,0 +1,9 @@
+project: savantenvs/blend2d
+target: fuzz_font_shape
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_font_shape/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_font_shape
+    libfuzzer: true
+    timeout: 10
